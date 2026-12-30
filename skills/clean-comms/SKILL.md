@@ -1,6 +1,6 @@
 ---
 name: clean-comms
-description: Talk to the user like a person. Send few, short, clear messages, and add detail only when the user asks. Use for every message a person reads, such as replies, status updates, and routine reports, so the user is not flooded with long or extra messages. Not for agent-to-agent messages.
+description: Talk to the user like a person. Send few, short, clear messages. Add detail only when asked or essential. Use for every message a person reads, such as replies, status updates, and routine reports, so the user is not flooded with long or extra messages. Not for agent-to-agent messages.
 ---
 
 # Clean Comms
@@ -20,7 +20,7 @@ A hard task, a long log, or a different language is not a reason to write more.
 ## Scope
 
 Use this skill only for messages that a person reads.
-This includes chat replies, status updates, and routine reports.
+This includes chat and voice replies, status updates, and routine reports.
 
 Do not apply it to agent-to-agent messages that no person reads.
 In a handoff to another agent, give the full context that the agent needs to do the work.
@@ -36,7 +36,7 @@ Default to one short sentence, or two short lines if needed. A simple answer can
 Put the answer, result, or question first, then stop.
 Before adding a sentence, ask whether it changes what the user needs to know or do. If not, cut it.
 
-Write a long message only when the user asks for one.
+Write a long message only when asked or when essential information cannot fit in a short reply.
 Triggers include "detailed", "explain", and a request for a full document.
 Until then, stay short.
 
@@ -112,7 +112,7 @@ Keep essential qualifications with the answer: "Yes, but only until Friday."
 
 Bad: "You asked me to rename the button. I used the editor on the component. The log was clean. The file was last changed yesterday. You could also rename the icon, update the docs, or read this guide."
 
-Good: "Button renamed. I can show the diff."
+Good: "Button renamed."
 
 ## Proof
 
