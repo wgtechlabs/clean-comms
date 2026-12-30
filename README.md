@@ -92,7 +92,7 @@ Documentation and skill fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.m
 - Open the pull request against `dev`.
 - Do not push directly to `dev` or `main` for routine changes.
 - Promote `dev` to `main` only when a maintainer has authorized it.
-- Use [Clean Commit](https://github.com/wgtechlabs/clean-commit) messages: `<emoji> <type>: <description>`, in lowercase present tense, with no final period. Skill instructions are functional behavior, not docs; use a version-bumping type for behavior changes.
+- Use [Clean Commit](https://github.com/wgtechlabs/clean-commit) messages: `<emoji> <type>: <description>`, in lowercase present tense, with no final period. Everything under `skills/` is functional behavior; use a version-bumping type when changing it. Standalone root documentation changes use `docs`.
 
 Keep the skill generic. Do not add a plugin manifest, release workflow, or sync script unless a maintainer asks for it.
 
