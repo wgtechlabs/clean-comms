@@ -7,8 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [0.1.5] - 2026-12-30
+
 ### Changed
 
+- improve correction replies and release classification (#13)
+- update CHANGELOG.md for v0.1.4
 - reinforce natural, straight-to-point replies (#11)
 - update CHANGELOG.md for v0.1.4
 - mention optional clean vibes (#9)
