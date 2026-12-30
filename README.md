@@ -7,9 +7,9 @@
 
 **Clean Comms** is a generic skill that teaches an AI agent to talk to its user in short, clear messages.
 
-It is for anyone whose agent can load an Agent Skills folder. Talking to the agent should feel like chatting with a person. The agent sends few messages. It adds detail only when the user asks.
+It is for anyone whose agent can load an Agent Skills folder. Talking to the agent should feel like chatting with a person. The agent sends few, natural messages and keeps only the information needed. It adds detail when the user asks or when omitting it would matter.
 
-The skill covers messages that a person reads. Agent-to-agent handoffs that no person reads are out of scope, so those can carry full context.
+The skill covers messages that a person reads or hears. Agent-to-agent handoffs that no person reads or hears are out of scope, so those can carry full context.
 
 You can pair it with [Clean Vibes](https://github.com/wgtechlabs/clean-vibes) when you also want warmth and a small emoji set in chat with the person who runs the agent. Clean Vibes is optional. It does not change this skill. Clean Comms still uses no emoji.
 
@@ -17,10 +17,10 @@ You can pair it with [Clean Vibes](https://github.com/wgtechlabs/clean-vibes) wh
 
 ## ✨ Features
 
-- **Short by default.** A reply is one or two lines. The answer, result, or question is in the first line.
+- **Short by default.** A reply is one short sentence or two lines if needed. The answer comes first.
 - **One message per update.** The agent writes for a result, a decision you must make, or a blocker. It does not narrate progress.
-- **No extra information.** It does not restate the task, explain its process, or add options you did not ask for.
-- **Plain detail when you ask.** A longer answer waits for a request such as "detailed", "explain", or a full document.
+- **No extra information.** It cuts filler, recaps, routine offers, and unrequested options in chat and voice.
+- **Plain detail when you ask.** Give more detail when asked or when leaving it out would materially change the answer.
 - **Your language and register.** The agent matches how you write, including mixed language, without making the reply longer.
 
 ## 🚀 Getting Started
@@ -46,13 +46,15 @@ Button renamed. Tests passed.
 
 That sample shows the reply shape. It is not a test result from this repository. The agent does not first send "On it." and then recap the same work.
 
-If one extra detail would help, the agent may add one short offer:
+A quick status answer is just the current state and any important blocker:
 
 ```text
-Button renamed. I can show the diff.
+CI green. Review pending.
 ```
 
-A long message is for an explicit request, such as "explain" or "detailed", or for a full document. Until then, the reply stays short. The same limit applies in every language.
+It does not recap the work or routinely offer more details.
+
+A long message is for an explicit request, such as "explain" or "detailed", or for a full document. Keep essential qualifications with the answer even when no detail is requested. Otherwise, stay short. The same limit applies in every language.
 
 A finished update carries one short proof, such as a check result or a link. The agent does not say "done" without it. If it could not verify the result, it names the next check.
 
