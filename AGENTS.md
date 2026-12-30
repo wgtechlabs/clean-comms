@@ -16,6 +16,7 @@ Extra detail belongs in the skill only when a rule needs it to be usable.
 ## Documentation
 
 - Keep the skill folder and the frontmatter `name` as `clean-comms`.
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution and review process.
 - Update the README when install steps or skill behavior change.
 - Preserve the MIT license.
 - Do not add a plugin manifest, release workflow, or sync script unless asked.
@@ -29,7 +30,8 @@ Extra detail belongs in the skill only when a rule needs it to be usable.
 - Use Clean Commit messages: `<emoji> <type>: <description>`.
   Use lowercase, present-tense descriptions. Do not add a final period.
   Common pairs are `📦 new`, `🔧 update`, `🗑️ remove`, `⚙️ setup`, and `🧪 test`.
-- This is a skill product: treat its Markdown instructions as functional code, not documentation. Do not use `📖 docs` for changes in this repository. Choose the Clean Commit type by the effect of the change; use `🔧 update` for modifications or corrections to existing skill behavior or repository guidance, `📦 new` for new capabilities, and the corresponding type for other changes.
+- This is a skill product: the Markdown instructions in `skills/clean-comms/` and `AGENTS.md` define agent behavior and must be treated as functional code, not ordinary documentation. Never classify changes to those instructions as `📖 docs` simply because the files are Markdown. Use `🔧 update` for modifications or corrections to existing behavior, `📦 new` for new capabilities, and the corresponding functional type for other changes.
+- Reserve `📖 docs` for standalone explanatory documentation such as README or CONTRIBUTING changes that do not alter skill behavior or repository rules.
 - Skill behavior changes must use a version-bumping type so the release workflow creates a new version. Keep README, AGENTS.md, and SKILL.md changes that implement the same behavior under the same functional classification.
 
 ## Validation
