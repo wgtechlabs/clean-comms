@@ -9,7 +9,7 @@
 
 It is for anyone whose agent can load an Agent Skills folder. Talking to the agent should feel like chatting with a person. The agent sends few, natural messages and keeps only the information needed. It adds detail when the user asks or when omitting it would matter.
 
-The skill covers messages that a person reads. Agent-to-agent handoffs that no person reads are out of scope, so those can carry full context.
+The skill covers messages that a person reads or hears. Agent-to-agent handoffs that no person reads or hears are out of scope, so those can carry full context.
 
 You can pair it with [Clean Vibes](https://github.com/wgtechlabs/clean-vibes) when you also want warmth and a small emoji set in chat with the person who runs the agent. Clean Vibes is optional. It does not change this skill. Clean Comms still uses no emoji.
 
