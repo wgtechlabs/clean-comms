@@ -28,7 +28,9 @@ Extra detail belongs in the skill only when a rule needs it to be usable.
 - Promote `dev` to `main` only when authorized.
 - Use Clean Commit messages: `<emoji> <type>: <description>`.
   Use lowercase, present-tense descriptions. Do not add a final period.
-  Common pairs are `📖 docs`, `📦 new`, `🔧 update`, `⚙️ setup`, and `🧪 test`.
+  Common pairs are `📦 new`, `🔧 update`, `🗑️ remove`, `⚙️ setup`, and `🧪 test`.
+- This is a skill product: treat its Markdown instructions as functional code, not documentation. Do not use `📖 docs` for changes in this repository. Choose the Clean Commit type by the effect of the change; use `🔧 update` for modifications or corrections to existing skill behavior or repository guidance, `📦 new` for new capabilities, and the corresponding type for other changes.
+- Skill behavior changes must use a version-bumping type so the release workflow creates a new version. Keep README, AGENTS.md, and SKILL.md changes that implement the same behavior under the same functional classification.
 
 ## Validation
 
