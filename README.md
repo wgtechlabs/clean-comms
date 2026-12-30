@@ -20,7 +20,7 @@ You can pair it with [Clean Vibes](https://github.com/wgtechlabs/clean-vibes) wh
 - **Short by default.** A reply is one short sentence or two lines if needed. The answer comes first.
 - **One message per update.** The agent writes for a result, a decision you must make, or a blocker. It does not narrate progress.
 - **No extra information.** It cuts filler, recaps, routine offers, and unrequested options in chat and voice.
-- **Plain detail when you ask.** A longer answer waits for a request such as "detailed", "explain", or a full document.
+- **Plain detail when you ask.** Give more detail when asked or when leaving it out would materially change the answer.
 - **Your language and register.** The agent matches how you write, including mixed language, without making the reply longer.
 
 ## 🚀 Getting Started
