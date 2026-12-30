@@ -20,7 +20,7 @@ Thank you for helping make agent communication shorter, clearer, and more natura
 
 Follow [Clean Commit](https://github.com/wgtechlabs/clean-commit): `<emoji> <type>: <description>` using lowercase, present-tense descriptions with no final period.
 
-The Markdown in `skills/` and `AGENTS.md` is functional agent behavior, not ordinary docs. Classify changes by their effect, not the filename.
+Everything under `skills/` is functional agent behavior, not ordinary docs. Use a functional commit type for those changes. Standalone changes to root `AGENTS.md`, `README.md`, `LICENSE`, and `CONTRIBUTING.md` use `📖 docs`. The release workflow generates `CHANGELOG.md`; do not edit it manually.
 
 - `🔧 update: improve quick status replies` — changes existing behavior (patch release).
 - `📦 new: add a new communication capability` — adds behavior (minor release).
