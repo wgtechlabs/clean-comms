@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- reinforce natural, straight-to-point replies (#11)
+- update CHANGELOG.md for v0.1.4
 - mention optional clean vibes (#9)
 
 ## [0.1.4] - 2026-11-08
