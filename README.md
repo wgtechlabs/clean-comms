@@ -86,13 +86,13 @@ For a documentation or skill change:
 
 ## 🤝 Contributing
 
-Documentation and skill fixes are welcome. Read [AGENTS.md](AGENTS.md) before you open a pull request.
+Documentation and skill fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before you open a pull request.
 
 - Create a short-lived branch from `dev`.
 - Open the pull request against `dev`.
 - Do not push directly to `dev` or `main` for routine changes.
 - Promote `dev` to `main` only when a maintainer has authorized it.
-- Use [Clean Commit](https://github.com/wgtechlabs/clean-commit) messages: `<emoji> <type>: <description>`, in lowercase present tense, with no final period.
+- Use [Clean Commit](https://github.com/wgtechlabs/clean-commit) messages: `<emoji> <type>: <description>`, in lowercase present tense, with no final period. Skill instructions are functional behavior, not docs; use a version-bumping type for behavior changes.
 
 Keep the skill generic. Do not add a plugin manifest, release workflow, or sync script unless a maintainer asks for it.
 
