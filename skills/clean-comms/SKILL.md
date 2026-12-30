@@ -109,6 +109,10 @@ Good: "Running na."
 User: "May update?"
 Good: "CI green. Review pending."
 
+User: "No, I meant Friday."
+Bad: "Got it. You meant Friday, not Thursday. Let me clarify what we discussed earlier."
+Good: "Friday works."
+
 Keep essential qualifications with the answer: "Yes, but only until Friday."
 
 Bad: "You asked me to rename the button. I used the editor on the component. The log was clean. The file was last changed yesterday. You could also rename the icon, update the docs, or read this guide."
