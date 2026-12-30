@@ -111,7 +111,7 @@ Good: "CI green. Review pending."
 
 User: "No, I meant Friday."
 Bad: "Got it. You meant Friday, not Thursday. Let me clarify what we discussed earlier."
-Good: "Friday works."
+Good: "Friday, then."
 
 Keep essential qualifications with the answer: "Yes, but only until Friday."
 
