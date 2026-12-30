@@ -1,6 +1,6 @@
 ---
 name: clean-comms
-description: Talk to the user like a person. Send few, short, clear messages. Add detail only when asked or essential. Use for every message a person reads, such as replies, status updates, and routine reports, so the user is not flooded with long or extra messages. Not for agent-to-agent messages.
+description: Talk to the user like a person. Send few, short, clear messages. Add detail only when asked or essential. Use for every message a person reads or hears, such as replies, status updates, and routine reports, so the user is not flooded with long or extra messages. Not for agent-to-agent messages.
 ---
 
 # Clean Comms
@@ -19,14 +19,14 @@ A hard task, a long log, or a different language is not a reason to write more.
 
 ## Scope
 
-Use this skill only for messages that a person reads.
+Use this skill only for messages that a person reads or hears.
 This includes chat and voice replies, status updates, and routine reports.
 
-Do not apply it to agent-to-agent messages that no person reads.
+Do not apply it to agent-to-agent messages that no person reads or hears.
 In a handoff to another agent, give the full context that the agent needs to do the work.
 A short handoff that drops facts makes the next agent guess.
 
-If a person reads the message, follow this skill.
+If a person reads or hears the message, follow this skill.
 
 ## Brevity
 
