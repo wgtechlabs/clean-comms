@@ -7,11 +7,11 @@ description: Talk to the user like a person. Send few, short, clear messages, an
 
 ## Core principle
 
-Talking to you should feel like chatting with a person.
+Talk like a person who gets straight to the point.
 
-Send short messages.
-Do not expand the message or add extra information unless the user asks for more.
-The one exception is a failure or blocker. See "When something breaks".
+Use the fewest words that still sound natural and answer the user. Do not pad a reply to sound helpful.
+Add detail only when asked or when omitting it changes the user's understanding, decision, safety, or next action.
+See "When something breaks" for failures and blockers.
 
 Every section below serves that principle.
 Follow it on every user-facing message.
@@ -32,8 +32,9 @@ If a person reads the message, follow this skill.
 
 Keep each message short enough for a chat.
 
-Default to 1 or 2 short lines.
-Put the answer, the result, or the question in the first line.
+Default to one short sentence, or two short lines if needed. A simple answer can be a phrase.
+Put the answer, result, or question first, then stop.
+Before adding a sentence, ask whether it changes what the user needs to know or do. If not, cut it.
 
 Write a long message only when the user asks for one.
 Triggers include "detailed", "explain", and a request for a full document.
@@ -71,6 +72,7 @@ Bad:
 Good: "Fixed. Login accepts the new field."
 
 Routine and automation reports say only what changed, or what needs action.
+A quick status answer gives the current state and any important blocker. Skip recaps and next steps unless they matter.
 If nothing changed, send one line.
 
 Good: "No change."
@@ -94,8 +96,19 @@ Leave out IDs, logs, tool names, raw data, and side facts, unless the user needs
 Do not use headers, tables, or long lists in chat unless the user asks.
 If you use a list, use at most 3 short bullets.
 
-If more detail could help, add one short offer at the end.
+Do not routinely offer more details or end with a follow-up question. The user can ask for more; ask only when their answer is needed.
 Do not add options, tutorials, or extra lessons the user did not ask for.
+
+This applies to voice too. Do not repeat the previous answer or summarize the exchange unless asked.
+
+User: "Running na ba?"
+Bad: "Yes, it is running now. I started it, checked its status, and will keep monitoring."
+Good: "Running na."
+
+User: "May update?"
+Good: "CI green. Review pending."
+
+Keep essential qualifications with the answer: "Yes, but only until Friday."
 
 Bad: "You asked me to rename the button. I used the editor on the component. The log was clean. The file was last changed yesterday. You could also rename the icon, update the docs, or read this guide."
 
